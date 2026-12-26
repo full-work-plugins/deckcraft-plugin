@@ -1,7 +1,7 @@
 {
   "name": "deckcraft",
-  "version": "0.1.0-dev.20261111.1",
-  "url": "https://github.com/full-aigc-plugins/deckcraft-plugin/releases/download/v0.1.0-dev.20261019.1/deckcraft-runtime.tgz",
+  "version": "0.2.4-dev.20261227.1",
+  "url": "https://github.com/full-work-plugins/deckcraft-plugin/releases/download/v0.1.0-dev.20261019.1/deckcraft-runtime.tgz",
   "sha256": "60b1cf27cb1da14bb07391584cf50a2660f333a0250d54f533d998d5d5ab102e",
   "files": {
     "adapter.mjs": "9a53ce99e5f8a91d3da7b55ac753df944da5f689959b17501797f4e3aea7b7f6",
