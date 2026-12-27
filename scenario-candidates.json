@@ -4,35 +4,35 @@
   "skills": [
     {
       "name": "deckcraft-editor",
-      "sha256": "9a4d5f9c5ff83ba7bb3e3d6223e29c06d91b48e64afed7ae7ecc00f8a2127800"
+      "sha256": "fedea48710dba0294bcb4e0e3d0268a697de48cc7ff4793b3c821d7e5784a667"
     },
     {
       "name": "deckcraft-pitch-deck",
-      "sha256": "2b51345fa073f4151419b9bfd2e9ccbea17eb28b9213c7c14fbbfb4d3edfc3fd"
+      "sha256": "abf8fa0e73b24ff72de80ecbbbd0095b0834e4e0d33564cb546839fecf344c39"
     },
     {
       "name": "deckcraft-weekly-report",
-      "sha256": "d1d15a51e690e3e7f9d12847c2b43374060fe52682a6c5b08b0508dc8c898fc4"
+      "sha256": "bfa673a005d6a9e5a70c5d71f654cca65ae1d8c1e56968b2ed360bb74bc0c721"
     },
     {
       "name": "deckcraft-training-slides",
-      "sha256": "abcff14227ac3582a2baf4b8bbd29c56cc68702ee2a98386b73c8db5d3fa8a62"
+      "sha256": "cd1b01df373e8b8942ca27399ae86748f410716d1f4dab1c2381007acbc96390"
     },
     {
       "name": "deckcraft-data-story",
-      "sha256": "e759e426bff4ff4ef02de56f1668d71c1a93753ddc582cd7f774c9b4b94dad71"
+      "sha256": "86adce93b88846745d5a2c79e7f4b4ca8898c3f39a0873f0af68ac32b5e98848"
     },
     {
       "name": "deckcraft-brand-template",
-      "sha256": "856aaedbd3518ecba3c91b9c1d5ed3ace11d5d0d0dc1fa65a962169f42b9b198"
+      "sha256": "b5dc29e8074ee9119689138cbdbf22d36f93fc78c1a3b38a2742b21af3956286"
     },
     {
       "name": "deckcraft-slide-redesign",
-      "sha256": "9b2fc6b6db67d14bc2bb364e0907fc783770a390771109be2a68b2ceeb9b7733"
+      "sha256": "1dfb70a9b0d6f26b4e8856273aebd267e4b8f1b3798c9afa541cdf31af4a46ae"
     },
     {
       "name": "deckcraft-option-comparison",
-      "sha256": "a0b5148a2e1c9ca9745367ed02695599cad98044694d71fb902740313e417844"
+      "sha256": "e5eebba60bb0302ba187f256d5e258ae254c613ee0994e4797cf6860b82062c0"
     }
   ]
 }
